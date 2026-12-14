@@ -57,7 +57,7 @@ echo "Downloading sam2.1_hiera_large.pt checkpoint..."
 $CMD $sam2p1_hiera_l_url || { echo "Failed to download checkpoint from $sam2p1_hiera_l_url"; exit 1; }
 
 # YOLO Face checkpoint
-YOLO_FACE_URL="https://github.com/YapaLab/yolo-face/releases/download/v0.0.0/yolov8n-face.pt"
+YOLO_FACE_URL="https://github.com/akanametov/yolo-face/releases/download/1.0.0/yolov8n-face.pt"
 
 echo "Downloading yolov8n-face.pt checkpoint..."
 $CMD $YOLO_FACE_URL || { echo "Failed to download checkpoint from $YOLO_FACE_URL"; exit 1; }
